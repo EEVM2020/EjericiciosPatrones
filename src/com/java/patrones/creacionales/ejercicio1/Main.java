@@ -5,6 +5,7 @@ import java.util.Arrays;
 public class Main {
 
     public static void main(String[] args) {
+        //Patrón builder
         AutomovilBuilder builder ;
         Automovil auto1=new AutomovilBuilder().setColor("Rojo").setTipoMotor(TipoMotorEnum.MOTOR_DIESEL).build();
         System.out.println("auto1 " + auto1.toString());

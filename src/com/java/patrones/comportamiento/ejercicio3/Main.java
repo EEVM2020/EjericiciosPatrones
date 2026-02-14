@@ -3,6 +3,7 @@ package com.java.patrones.comportamiento.ejercicio3;
 public class Main {
 
     public static void main(String[] args) {
+        //Patrón mediator
         IChatMediator chatGrupal1 = new ChatGrupal("Sala 1");
         IChatMediator chatGrupal2 = new ChatGrupal("Sala 2");
 
